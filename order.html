@@ -1,0 +1,86 @@
+
+<!-- Document Setup -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Your Order</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+     <!-- Header and Navigation -->
+
+<header>
+    <a href="index.html"><img src="images/avant-logo.png" alt="AVANT STUDIOS"></a>
+   <nav>
+    <a href="index.html">Home</a>
+    <a href="features.html">Collection</a>
+    <a href="order.html" aria-current="page">Order</a>
+</nav>
+</header>
+
+   <!-- Main Content -->
+
+<main>
+
+ <!-- Order Request Form -->
+     
+    <section class="order-section">
+        <h2>ORDER REQUEST</h2>
+        <form class="order-form" action="#" method="post">
+            <label for="order-name">Your Name:</label>
+            <input type="text" id="order-name" name="name" required>
+            <label for="order-email">Your Email:</label>
+            <input type="email" id="order-email" name="email" required>
+            <label for="order-item">Product:</label>
+            <select id="order-item" name="product">
+                <option>AVANT VOL 1 Hoodie (Black) — $120.00</option>
+                <option>AVANT VOL 1 Pants (Black) — $100.00</option>
+                <option>AVANT VOL 1 Hoodie (White) — $120.00</option>
+                <option>AVANT VOL 1 Pants (White) — $100.00</option>
+            </select>
+            <label for="order-message">Additional Details:</label>
+            <textarea id="order-message" name="message" rows="4"></textarea>
+            <button type="submit">Send Order Request</button>
+        </form>
+    </section>
+    <section class="collection">
+        <p>ALWAYS MOVE FORWARD.</p>
+        <p>AVANT STUDIOS — NEVER ORDINARY.</p>
+    </section>
+    
+    <!-- Contact Information -->
+
+    <h1>Contact Us</h1>
+    <h2>MAIL US</h2>
+    <p><a href="mailto:Anavtstudios@gmail.com">Anavtstudios@gmail.com</a></p>
+    <p>Thanks for visiting our website!</p>
+    
+    <!-- Customer Support Form -->
+     
+    <h3>CUSTOMER SUPPORT</h3>
+    <form class="contact-form" action="#" method="post">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="reason">Reason for Contact:</label>
+        <select id="reason" name="reason">
+            <option>Company Policy</option>
+            <option>Refund &amp; Return</option>
+            <option>Other</option>
+        </select>
+        <label for="message">Your Message:</label>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</main>
+
+  <!-- Footer -->
+
+<footer><p>© 2026 AVANT STUDIOS</p></footer>
+</body>
+</html>
